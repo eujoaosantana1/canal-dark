@@ -1,0 +1,58 @@
+NARRAÇÃO #05 - QUEM ESTÁ CANSADO FICA TRANSPARENTE  (AI Studio > Generate speech, modelo gemini-3.8-flash-tts)
+Voz: narradora menina. Testar o bloco 1 com Leda e com Sola e escolher antes de gravar o resto.
+Salvar cada bloco como narracao_blocos\b1.wav ... b6.wav. Depois juntar em narracao_bruta.wav e rodar 2_narracao_e_video_final.bat.
+
+===== BLOCO 1 (falas 0-5) =====
+ESTILO: Menina brasileira de 9 anos contando uma história engraçada da cidade dela. Animada, espertinha, ritmo rápido, sorrindo. Português do Brasil.
+TEXTO:
+Na minha cidade, quem está cansado fica transparente.
+O Tonhão, depois do treino de perna, sai da academia sem perna nenhuma.
+A Dona Neuza viu novela até as três da manhã.
+No outro dia, na fila do pão, era só um par de óculos.
+Eu sou a Maju. Eu nunca fico transparente.
+Eu durmo dez horas.
+
+===== BLOCO 2 (falas 6-14) =====
+ESTILO: A mesma menina, agora carinhosa falando da mãe, ficando um pouco culpada no fim. Em "Maju, me ajuda aqui?" imita de leve a voz cansada da mãe; em "Já vou, mãe." responde distraída, rápido. Português do Brasil.
+TEXTO:
+A minha mãe acorda às cinco.
+Faz café, faz marmita, trabalha o dia inteiro.
+De noite, lava a louça e ainda olha o meu dever.
+E toda semana dava pra ver um pouco mais da parede atrás dela.
+Teve dia que eu só achei ela pela xícara de café, flutuando.
+"Maju, me ajuda aqui?"
+"Já vou, mãe."
+Eu nunca ia.
+Na foto da escola, ela saiu só de vestido e sorriso.
+
+===== BLOCO 3 (falas 15-18) =====
+ESTILO: A menina nervosa e ansiosa, procurando a mãe; no fim, com raiva e magoada. Português do Brasil.
+TEXTO:
+Na sexta foi a minha apresentação.
+Eu procurei ela na plateia. Nada.
+Só uma cadeira com uma bolsa em cima.
+Eu fiquei com raiva. Ela tinha prometido.
+
+===== BLOCO 4 (falas 19-22) =====
+ESTILO: Baixinho, surpresa, a voz embargando. Lento. Pausa de 1 segundo antes de "Ela tava lá". Português do Brasil.
+TEXTO:
+Aí eu ouvi alguém batendo palma.
+Vindo da cadeira vazia.
+... Ela tava lá. Ela sempre tava lá.
+Eu é que não enxergava mais.
+
+===== BLOCO 5 (falas 23-26) =====
+ESTILO: Emocionada e terna, com um sorrisinho em "toda torta". Lento em "Primeiro a mão. Depois o sorriso." Português do Brasil.
+TEXTO:
+Naquela noite, eu lavei a louça. Fiz o meu lanche.
+Dobrei a roupa, toda torta.
+E a minha mãe foi voltando.
+Primeiro a mão. Depois o sorriso.
+
+===== BLOCO 6 (falas 27-30) =====
+ESTILO: Leve e engraçada, de volta ao tom do começo. "Só o crachá, flutuando" curtinho, como piada. Português do Brasil.
+TEXTO:
+Hoje eu acordei com a ponta dos dedos meio transparente.
+Tudo bem. Esse cansaço é meu.
+Só que aí o meu pai chegou do trabalho.
+Só o crachá, flutuando.

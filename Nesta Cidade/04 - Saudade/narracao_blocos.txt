@@ -1,0 +1,60 @@
+NARRAÇÃO #04 - SAUDADE VIRA PASSARINHO  (AI Studio > Generate speech, modelo gemini-3.8-flash-tts, voz Puck)
+Salvar cada bloco como narracao_blocos\b1.wav ... b6.wav. Depois juntar em narracao_bruta.wav e rodar 2_narracao_e_video_final.bat.
+
+===== BLOCO 1 (falas 0-8) =====
+ESTILO: Menino de 8 anos contando uma história engraçada da cidade dele. Animado, travesso, ritmo rápido, sorrindo.
+TEXTO:
+Na minha cidade, toda saudade vira um passarinho na sua janela.
+O Tonhão da academia tem um sabiá.
+Saudade da ex.
+Ele jura que é do frango da mãe.
+A Dona Neuza tem três. Um pra cada novela que acabou.
+Quando alguém viaja, a rua inteira fica piando.
+Eu sou o Theo. A minha janela? Vazia.
+Eu tenho celular, internet, joguinho.
+Não dá tempo de sentir falta de nada.
+
+===== BLOCO 2 (falas 9-16) =====
+ESTILO: Mesmo menino, agora curioso e um pouco misterioso. Carinhoso quando fala da avó. Em "Vem me ver, Theo" imita de leve a voz da avó; em "Semana que vem, vó" responde distraído.
+TEXTO:
+Mas a janela da minha vó... é lotada.
+Todo dia, mais um.
+Tem passarinho no varal, na antena, no vaso de arruda.
+A minha mãe diz que é saudade do vô. Eu também achava.
+A vó faz bolo de fubá toda quarta. Liga todo domingo.
+Vem me ver, Theo.
+Semana que vem, vó.
+Fazia um ano que era semana que vem.
+
+===== BLOCO 3 (falas 17-20) =====
+ESTILO: Mesmo menino, um pouco culpado. Começa normal e vai ficando tenso, espantado no final ("o telhado entortava").
+TEXTO:
+No domingo, ela ligou.
+Eu tava numa partida. Não atendi.
+Na segunda, eu passei na frente da casa dela.
+A janela tava tão cheia que o telhado entortava.
+
+===== BLOCO 4 (falas 21-23) =====
+ESTILO: Mesmo menino, baixinho, quase sussurrando, com a voz embargando. Pausa de 1 segundo antes de "Todos tinham boné azul".
+TEXTO:
+E aí eu vi: os passarinhos não eram do vô.
+Todos tinham boné azul. Igual ao meu.
+Um ano de passarinho. Um por dia. Todos eu.
+
+===== BLOCO 5 (falas 24-29) =====
+ESTILO: Mesmo menino, emocionado e terno, quase chorando de alegria. Lento e carinhoso em "Esse pode ficar".
+TEXTO:
+Eu bati na porta.
+Ela abriu com a mão suja de fubá.
+Eu abracei ela. E ouvi o barulho.
+Lá fora, a janela inteira levantou voo de uma vez.
+Ficou só um. Pequenininho.
+Esse é do vô. Esse pode ficar.
+
+===== BLOCO 6 (falas 30-33) =====
+ESTILO: Mesmo menino, voltando ao tom leve e engraçado, sorrindo. "Sujo de fubá" bem curtinho, como piada.
+TEXTO:
+Só que ontem, no meu quarto, eu acordei com um piado.
+Na minha janela.
+Um passarinho de óculos e avental.
+Sujo de fubá.

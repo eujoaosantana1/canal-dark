@@ -37,3 +37,9 @@ viralstick/projects/*_zerado/
 *.zip
 !**/cenas_*.zip
 !viralstick-kit.zip
+
+# ===== Na minha cidade (Nesta Cidade) =====
+Nesta Cidade/**/*.log
+Nesta Cidade/**/*.bak
+Nesta Cidade/**/cenas_previa/
+Nesta Cidade/**/cenas_final/

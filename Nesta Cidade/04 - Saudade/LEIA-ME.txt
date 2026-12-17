@@ -1,0 +1,21 @@
+NA MINHA CIDADE #04 - "Saudade vira passarinho"  (narrador: Theo, 8 anos)
+Mesmo padrao do #02/#03: Python + cairo, sem imagem de IA, 1080x1920, 60 fps, mesmo esqueleto,
+legenda palavra por palavra, trilha e efeitos sintetizados, cenas alinhadas pelos tempos da narracao.
+Roteiro aprovado: ROTEIRO_NA_MINHA_CIDADE_04_SAUDADE.md
+
+COMO USAR
+1) 1_previa.bat  -> PREVIA_saudade.mp4 (540x960, 30 fps) com os tempos ESTIMADOS (sem narracao).
+2) Narracao: narracao_blocos.txt tem os 6 blocos com o texto e a direcao de cada um (voz Puck, AI Studio).
+   Salvar em narracao_blocos\b1.wav ... b6.wav e juntar em narracao_bruta.wav (pausa ~0,6 s entre blocos;
+   ~1 s antes do bloco 4).
+3) 2_narracao_e_video_final.bat -> voz.py, transcricao, alinhamento (tempos.json) e o video final
+   na_minha_cidade_saudade_v1.mp4.
+
+ARQUIVOS (codigo\)
+roteiro.py   falas (uma linha = um trecho) e tempos estimados
+cenas.py     elenco (Theo de bone azul, Vo de oculos e avental, mae, Tonhao, Dona Neuza), passarinho, 28 cenas
+             casa_vo(): telhado que entorta + 94 poleiros (peitoril, moldura, varal, calha, antena, vaso)
+cenarios.py  cenarios do #02/#03 + fachada (casa da vo) + quarto_dia (quarto do Theo de dia)
+motor2.py    igual ao #03; o bone agora aceita cor propria (bonec/bonec2)
+som.py       piado, piadeira, revoada, rangido do telhado, toc-toc, porta, celular, joguinho, folhas do calendario
+montar.py / render2.py / prova2.py (folha de prova: python prova2.py 3 [01 14 22] -> p.jpg)

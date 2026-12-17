@@ -1,0 +1,55 @@
+NARRAÇÃO #05 - A PADARIA DO SEU JORGE VENDE O DIA DE ONTEM  (AI Studio > Generate speech, gemini-3.8-flash-tts, voz Leda)
+Salvar cada bloco como narracao_blocos\b1.wav ... b6.wav. Depois juntar em narracao_bruta.wav e rodar 2_narracao_e_video_final.bat.
+
+===== BLOCO 1 (falas 0-6) =====
+ESTILO: Menina brasileira de 9 anos contando uma história engraçada do bairro dela. Animada, espertinha, ritmo rápido, sorrindo. Português do Brasil.
+TEXTO:
+Na minha cidade, a padaria do Seu Jorge vende o dia de ontem.
+Pela metade do preço. Igual pão.
+O Tonhão compra ontem todo dia. Ele gosta de treinar perna duas vezes.
+A Dona Neuza compra o capítulo de ontem da novela.
+Ela já sabe o final. E chora igual.
+Eu sou a Maju, da Vila Sossego.
+E eu tava juntando moeda pra comprar o meu aniversário.
+
+===== BLOCO 2 (falas 7-13) =====
+ESTILO: A mesma menina lembrando a festa, feliz no começo; murcha em "Só faltou o meu pai". Em "Desculpa, filha. Plantão." imita de leve a voz grave e cansada do pai. "Eu nem respondi" seco, emburrada. A lista das moedas rápida e orgulhosa. Português do Brasil.
+TEXTO:
+Teve bolo de brigadeiro, pula-pula, a minha vó dançando.
+Só faltou o meu pai.
+Ele é vigia. Trabalha de noite.
+"Desculpa, filha. Plantão."
+Eu nem respondi.
+Juntei moeda a semana inteira.
+Sobra do lanche, troco do pão, moeda achada no sofá.
+
+===== BLOCO 3 (falas 14-17) =====
+ESTILO: Animada e educadinha pedindo no balcão; em "Esse esgotou." imita a voz grossa e calma de um padeiro velho; no fim indignada, quase gritando. Português do Brasil.
+TEXTO:
+Na sexta, eu fui na padaria.
+"Seu Jorge, um sábado, por favor. O do meu aniversário."
+"Esse esgotou."
+Esgotou? O dia era meu!
+
+===== BLOCO 4 (falas 18-22) =====
+ESTILO: As duas primeiras frases imitando a voz grossa e calma do padeiro, devagar. Depois a menina baixinho, surpresa, a voz embargando. Lento. Pausa de 1 segundo antes de "Aí eu vi". Português do Brasil.
+TEXTO:
+"Tem um freguês que compra ele toda manhã. Chega de uniforme, cheirando a café."
+... Aí eu vi, esquecido no balcão, o crachá do meu pai.
+Ele comprava o meu aniversário todo dia.
+Pra ver a festa que ele perdeu.
+
+===== BLOCO 5 (falas 23-26) =====
+ESTILO: Emocionada e terna, devagar. "Pai, não precisa mais comprar." carinhoso, quase sussurrado. Sorrisinho em "Com bolo de ontem." Português do Brasil.
+TEXTO:
+Naquela noite, eu esperei ele chegar do plantão.
+"Pai, não precisa mais comprar."
+E eu cantei parabéns de novo. Só pra ele.
+Com bolo de ontem.
+
+===== BLOCO 6 (falas 27-29) =====
+ESTILO: Leve e engraçada, de volta ao tom do começo, espertinha. "Amanhã eu só vendo fiado." imitando a voz grossa do padeiro, seca, como piada. Português do Brasil.
+TEXTO:
+Hoje eu voltei na padaria.
+"Seu Jorge, tem amanhã?"
+"Amanhã eu só vendo fiado."

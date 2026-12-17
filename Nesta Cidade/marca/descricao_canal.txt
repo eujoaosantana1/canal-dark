@@ -1,0 +1,48 @@
+NA MINHA CIDADE - PERFIL (lançamento primeiro no TikTok; YouTube depois)
+
+######################################################################
+TIKTOK
+######################################################################
+NOME (até 30 caracteres): Na Minha Cidade
+USUÁRIO (@): @naminhacidade   (alternativas: @naminhacidade.oficial, @historiasnaminhacidade)
+  -> o TikTok avisa na hora se está livre. Usar o mesmo @ depois no YouTube e no Instagram.
+
+FOTO: perfil_davi_800.png  (o TikTok recorta em círculo; o Davi é o que se lê melhor no ícone pequeno
+      ao lado dos vídeos no feed). Teste em círculo: perfil_teste_circulo.jpg
+
+BIO (limite do TikTok: 80 caracteres) - escolher UMA:
+  A (79): Na minha cidade, toda regra esconde uma história. Qual é a regra da SUA cidade?
+  B (78): Histórias animadas de uma cidade com regras estranhas. Qual é a da SUA cidade?
+  Recomendada: A (repete o bordão do vídeo e já puxa comentário).
+  O link na bio só aparece com 1.000 seguidores (ou conta comercial); por enquanto, sem link.
+
+ORDEM DE LANÇAMENTO SUGERIDA
+  1) #02 A sombra (Lia)  2) #03 O medo encolhe (Davi)  - 1 por dia.
+  Depois que os dois estiverem no ar, fixar os dois no topo do perfil (Fixar, nos 3 pontinhos do vídeo).
+  Capas: escolher pelo arquivo, não um quadro do vídeo:
+    #02 -> 02 - Sombra\capa_A_sombra_tiktok.jpg  (versão com o título descido; a original cortava na grade)
+    #03 -> 03 - Medo\capa_A_medo.jpg
+  As duas mantêm o título inteiro no corte 3:4 da grade do perfil.
+  Marcar "Conteúdo gerado por IA" (a voz é de IA).
+
+######################################################################
+YOUTUBE (quando abrir o canal)
+######################################################################
+NOME: Na Minha Cidade      IDENTIFICADOR: o mesmo @ do TikTok
+
+FOTO DE PERFIL (800x800):
+  RECOMENDADA: perfil_davi_800.png    - Davi sozinho; é a que mais se lê no círculo pequeno (40 px)
+  perfil_irmaos_800.png               - Bia e Davi juntos
+  perfil_copo_800.png                 - Tonhão no copo (engraçado, mas some no tamanho pequeno)
+  (Mesma foto do canal em espanhol: Reglas de mi Ciudad (ES)\marca\perfil_reglas_800.png)
+
+DESCRIÇÃO DO CANAL (copiar a partir da linha abaixo)
+----------------------------------------------------------------------
+Na minha cidade, tudo tem uma regra. E cada regra esconde uma história.
+Aqui a sua sombra faz tudo o que te dá vergonha, quem tem medo encolhe do tamanho do medo e ninguém sai igual entrou.
+Histórias animadas curtas, contadas pelas crianças da cidade. Episódio novo toda semana.
+Qual seria a regra da SUA cidade? Escreve nos comentários: a melhor pode virar o próximo vídeo.
+----------------------------------------------------------------------
+
+PALAVRAS-CHAVE DO CANAL (Configurações > Canal > Informações básicas)
+na minha cidade, historias animadas, animação, desenho animado, historias curtas, historias emocionantes, historias para refletir, shorts animados, regras estranhas, historias de criança, familia, irmãos

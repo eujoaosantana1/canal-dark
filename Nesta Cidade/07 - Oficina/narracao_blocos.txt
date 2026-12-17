@@ -1,0 +1,57 @@
+NARRAÇÃO #07 - A OFICINA DO SEU ZÉ  (AI Studio > Generate speech, gemini-3.8-flash-tts, voz Leda)
+Salvar cada bloco como narracao_blocos\b1.wav ... b6.wav. Depois juntar em narracao_bruta.wav e rodar 2_narracao_e_video_final.bat.
+
+===== BLOCO 1 (falas 0-4) =====
+ESTILO: Menina brasileira de 10 anos contando uma coisa engraçada do bairro dela. Animada, espertinha, ritmo rápido, sorrindo. Português do Brasil.
+TEXTO:
+Na minha cidade, a oficina do Seu Zé conserta tudo. Menos o que foi quebrado de propósito.
+O Tonhão levou uma balança que caiu sozinha.
+O Seu Zé devolveu do mesmo jeito. Sem conserto.
+Eu sou a Gabi, da Vila Sossego.
+E a Duda é a minha melhor amiga desde o prezinho.
+
+===== BLOCO 2 (falas 5-9) =====
+ESTILO: A mesma menina, feliz lembrando da amiga; depois enciumada e emburrada em "A Sofia" e "pedalar com ela". As duas últimas frases sérias, como quem conta um mistério. Português do Brasil.
+TEXTO:
+A gente fazia tudo junto. Até apostar corrida de bicicleta.
+Aí chegou uma menina nova na escola. A Sofia.
+E a Duda começou a pedalar com ela.
+Um dia, a bicicleta da Duda apareceu com a corrente arrebentada.
+Ela chorou o caminho inteiro até a oficina.
+
+===== BLOCO 3 (falas 10-14) =====
+ESTILO: A menina com suspense. O Seu Zé com voz de velho mecânico, grave, calma e firme. "Por quê?" com voz de outra menina chorosa. A última frase baixinho, envergonhada. Português do Brasil.
+TEXTO:
+O Seu Zé olhou a corrente bem de perto.
+"Essa eu não conserto."
+"Por quê?"
+"Porque alguém quebrou de propósito."
+A Duda olhou pra mim. E eu olhei pro chão.
+
+===== BLOCO 4 (falas 15-19) =====
+ESTILO: Confissão: a menina falando baixo e devagar, envergonhada, quase sussurrando. Pausa antes de "Naquela noite". No fim, coragem com a voz tremendo em "Seu Zé, fui eu que quebrei". Português do Brasil.
+TEXTO:
+Fui eu. Na noite anterior, com o alicate do meu pai.
+Eu achei que, sem bicicleta, ela ia voltar a andar comigo.
+Naquela noite, eu não dormi.
+No dia seguinte, eu voltei na oficina. Sozinha.
+"Seu Zé, fui eu que quebrei."
+
+===== BLOCO 5 (falas 20-25) =====
+ESTILO: O Seu Zé com voz grave, calma e gentil na primeira frase. Depois a menina perdida, insegura. Em "Aí a Duda chegou" vai se emocionando, a voz embargando em "Ela já sabia. Sempre soube." No fim, aliviada e carinhosa. Português do Brasil.
+TEXTO:
+"Então quem quebrou, conserta."
+Ele me deu a ferramenta e ficou só olhando.
+Eu não sabia nem por onde começar.
+Aí a Duda chegou. Sentou do meu lado. E segurou a corrente.
+Ela já sabia. Sempre soube.
+A gente consertou junto. Levou a tarde inteira.
+
+===== BLOCO 6 (falas 26-30) =====
+ESTILO: Feliz e orgulhosa nas duas primeiras frases. Depois de volta ao tom engraçado do começo. O Tonhão com voz grossa e envergonhada; o Seu Zé grave, com um sorrisinho na voz. Português do Brasil.
+TEXTO:
+E a corrente ficou melhor do que antes.
+No sábado, a gente apostou corrida. Nós três.
+Hoje o Tonhão voltou na oficina com a balança.
+"Seu Zé, essa caiu sozinha mesmo."
+"Essa eu conserto. Mas ela vai continuar falando a verdade."

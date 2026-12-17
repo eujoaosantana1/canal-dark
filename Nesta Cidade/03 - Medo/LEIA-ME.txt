@@ -1,0 +1,40 @@
+NA MINHA CIDADE #03 - "O medo encolhe"  (narrador: Davi, 7 anos)
+Mesmo padrao do #02 (Sombra): Python + cairo, sem imagem de IA, 1080x1920, 60 fps,
+mesmo esqueleto de personagens, legenda palavra por palavra, trilha e efeitos sintetizados,
+cenas alinhadas pelos tempos da narracao (codigo\tempos.json).
+
+COMO USAR
+1) 1_previa.bat  -> PREVIA_medo.mp4 (540x960, 30 fps) com os tempos ESTIMADOS (sem narracao).
+2) Grave a narracao no AI Studio e salve aqui como  narracao_bruta.wav
+   Direcao: "menino de 7 anos, voz aguda, animado no comeco, baixinho na virada".
+   Testar o bloco 1 com a Puck e com a Sola antes de gravar tudo.
+   Deixe uma pausa de ~1 s antes de "Era a Bia." (o voz.py preserva pausas de 0,8 s ou mais).
+3) 2_narracao_e_video_final.bat -> enxuga e acelera ate ~1:40 (voz.py), transcreve (faster-whisper),
+   alinha (tempos.json) e renderiza  na_minha_cidade_medo_v1.mp4  (1080x1920, 60 fps, com narracao).
+   Se aparecer AVISO de "corpo": a transcricao ouviu "cabe num corpo" -> regravar essa frase.
+
+COMO FOI FEITO DE VERDADE (16/12/2026)
+- Narracao: voz Puck no AI Studio (modelo Gemini 3.8 Flash TTS), pela pagina "Generate speech", sem chave de API
+  (a conta principal ficou sem credito na API). 6 blocos com direcao propria, salvos em narracao_blocos\b1..b6.wav
+  (b1 = falas 0-8, b2 = 9-19, b3 = 20-25, b4 = 26-32 baixinho, b5 = 33-42 terno, b6 = 43-44).
+  Juntados em narracao_bruta.wav (147 s) -> voz.py -> 2:01 (atempo 1,12; acelerar mais deixa a voz esganicada).
+- No navegador do app, o Download do AI Studio abre uma janela "Salvar como" que so o usuario confirma.
+- Video: na_minha_cidade_medo_v1.mp4 (2:02). Versao leve para o celular: na_minha_cidade_medo_v1_leve.mp4.
+- Capas: codigo\capa.py -> capa_A_medo.jpg, capa_B_dedo.jpg, capa_C_dedo.jpg, comparacao_capas.jpg.
+  Cada capa tem camera propria (assunto grande) e titulo entre y=300 e 620 (sobrevive ao corte 3:4).
+- Postagem: postagem_medo.txt.
+
+ARQUIVOS (codigo\)
+roteiro.py   falas (uma linha = um trecho) e tempos estimados
+cenas.py     elenco, poses, objetos e as 30 cenas (Davi, Bia, mae enfermeira, professora, Tonhao, Dona Neuza, criancas)
+cenarios.py  cenarios do #02 + quarto do Davi a noite + sala de casa com sofa
+motor.py / motor2.py  esqueleto e desenho (do #02; motor2 ganhou rabo de cavalo, moletom, pijama e jaleco)
+pinta.py     monta cada quadro (encolher com ancora, escuro + lanterna, relampago, legenda)
+som.py       trilha e efeitos (apito ao encolher, celular, latido, aspirador, trovao, chuva, porta, risada, ninar)
+montar.py    renderiza as cenas em paralelo e junta com o som
+capa.py      capas A/B/C a partir de quadros do video
+prova2.py    folha de prova:  python prova2.py 3 [01 14 22]  -> p.jpg
+cairo_compat.py  usa o pycairo no Windows (o #02 foi feito com cairocffi)
+
+FONTE: a legenda usa Poppins Bold. Se fontes\Poppins-Bold.ttf existir, ela e carregada so para o render;
+sem ela o Windows usa Arial Bold.

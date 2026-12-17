@@ -1,0 +1,55 @@
+NARRAÇÃO #06 - O GÁS SÓ ACABA QUANDO A FAMÍLIA PARA DE CONVERSAR  (AI Studio > Generate speech, gemini-3.8-flash-tts, voz Puck)
+Salvar cada bloco como narracao_blocos\b1.wav ... b6.wav. Depois juntar em narracao_bruta.wav e rodar 2_narracao_e_video_final.bat.
+
+===== BLOCO 1 (falas 0-4) =====
+ESTILO: Menino brasileiro de 8 anos contando uma coisa engraçada do bairro dele. Animado, espertinho, ritmo rápido, sorrindo. Português do Brasil.
+TEXTO:
+Na minha cidade, o gás só acaba quando a família para de conversar.
+O do Tonhão acaba toda semana. Ele só fala de supino.
+O da Dona Neuza nunca acabou. Ela conversa com a novela.
+Eu sou o Caio, da Vila Sossego.
+E o meu pai conta a piada mais ruim do mundo.
+
+===== BLOCO 2 (falas 5-9) =====
+ESTILO: A pergunta e a resposta da piada imitando a voz grossa e animada de um pai bobão, fazendo suspense. Depois o menino lembrando, primeiro rindo, depois cada vez mais desanimado. "aham" e "tanto faz" com voz entediada de quem cresceu. A última frase baixinha. Português do Brasil.
+TEXTO:
+"Por que o livro de matemática tá triste?"
+"Porque ele tem muitos problemas."
+Eu ria. Todo dia. Até eu ficar grande.
+Aí virou "aham". Depois, "tanto faz".
+E a chama lá de casa foi ficando pequenininha.
+
+===== BLOCO 3 (falas 10-14) =====
+ESTILO: A primeira frase com graça, como quem conta um fato que todo mundo conhece. Depois mais sério. O moço do gás com voz grave, calma e meio sem jeito. A última frase devagar e triste. Português do Brasil.
+TEXTO:
+Todo mundo sabe que gás só acaba no domingo.
+O nosso acabou no meio do feijão.
+Meu pai chamou o moço do gás.
+"Botijão novo não adianta. Aqui o problema é outro."
+Meu pai ficou olhando a panela fria.
+
+===== BLOCO 4 (falas 15-18) =====
+ESTILO: O menino devagar. Depois imita o pai com a voz grossa, tímida e esperançosa, fazendo a pergunta; pausa de 1 segundo antes de "Vem quá", dito bem bobo. A última frase com cara de quem segura o riso. Português do Brasil.
+TEXTO:
+Aí ele respirou fundo e tentou de novo.
+"Filho, o que o pato falou pra pata?"
+... "Vem quá."
+Era a pior piada do mundo.
+
+===== BLOCO 5 (falas 19-23) =====
+ESTILO: O menino rindo de verdade no começo, risada solta. Depois maravilhado em "a chama acendeu". No fim emocionado, a voz embargando de leve, mais devagar. Português do Brasil.
+TEXTO:
+E eu ri. De verdade. Daquela risada que sai pelo nariz.
+E a chama acendeu sozinha. Azul, bem alta.
+Meu pai riu também. E mostrou um caderninho.
+Quarenta piadas. Todas ruins. Treinadas a semana inteira.
+Só pra ouvir a minha risada de novo.
+
+===== BLOCO 6 (falas 24-28) =====
+ESTILO: Feliz e tranquilo na primeira frase. Depois contando um segredo, com carinho pela vizinha. A última frase decidida, com um sorrisinho. Português do Brasil.
+TEXTO:
+Agora o gás lá de casa não acaba nunca.
+Ontem o caminhão do gás tocou a musiquinha na frente da Dona Neuza.
+A novela dela acabou. E ela não tem com quem conversar.
+Eu peguei o caderninho do meu pai.
+E bati na porta dela.
