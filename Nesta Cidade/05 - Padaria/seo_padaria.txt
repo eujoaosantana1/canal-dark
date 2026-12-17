@@ -57,3 +57,8 @@ CAPAS (comparacao_capas.jpg)
 A: capa_A_ontem.jpg    - "A PADARIA VENDE O DIA DE ONTEM": Seu Jorge no balcão com o pacote "ONTEM" (combina com o título A).
 B: capa_B_esgotou.jpg  - "ALGUÉM COMPROU MEU ANIVERSÁRIO": Seu Jorge dizendo "Esse esgotou." e a etiqueta ESGOTADO no sábado (combina com o título B).
 C: capa_C_meu.jpg      - "ESGOTOU? O DIA ERA MEU!": a Maju indignada no balcão (mais emoção no rosto).
+
+===== VERSÃO PARA POSTAR (17/12) =====
+Postar o arquivo *_v2.mp4: abertura de 1,5 s (trecho de 43.0 s, sem narração) com "QUANTO CUSTA / O DIA DE ONTEM?" e depois o vídeo inteiro.
+Motivo: o #04 Saudade perdeu ~45% das pessoas no 1º segundo (abertura parada, sem pergunta).
+Refazer: python ../../abertura.py <t> 1.5 "<linha1>" "<linha2>" <v1> <v2> (dentro de codigo/)

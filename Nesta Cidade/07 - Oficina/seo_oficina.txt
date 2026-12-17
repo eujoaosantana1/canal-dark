@@ -57,3 +57,8 @@ CAPAS (comparacao_capas.jpg)
 A: capa_A_oficina.jpg    - "CONSERTA TUDO / MENOS ISSO": o Seu Zé, a bicicleta na bancada, a Duda chorando e a Gabi de cabeça baixa (combina com o título A).
 B: capa_B_bicicleta.jpg  - "QUEM QUEBROU A MINHA BICICLETA?": a Duda de mão na cabeça e a bicicleta com a corrente solta (mistério; combina com o título B).
 C: capa_C_balanca.jpg    - "CAIU SOZINHA?": o Tonhão sem graça e a balança com o carimbo SEM CONSERTO (mais humor).
+
+===== VERSÃO PARA POSTAR (17/12) =====
+Postar o arquivo *_v2.mp4: abertura de 1,5 s (trecho de 29.5 s, sem narração) com "QUEM QUEBROU / A MINHA BICICLETA?" e depois o vídeo inteiro.
+Motivo: o #04 Saudade perdeu ~45% das pessoas no 1º segundo (abertura parada, sem pergunta).
+Refazer: python ../../abertura.py <t> 1.5 "<linha1>" "<linha2>" <v1> <v2> (dentro de codigo/)
