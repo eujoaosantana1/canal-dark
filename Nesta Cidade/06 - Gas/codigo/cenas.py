@@ -435,7 +435,7 @@ PIADAS=['O pato e a pata (VEM QUÁ)','Livro de matemática','O tomate atravessou
 def caderno_aberto(x,t,k0,pag=lambda t:0):
     u=sm((t-k0)/.35)
     if u<=0:return
-    x.save();x.translate(540,1080);x.scale(.6+.4*u,.6+.4*u);x.rotate(-.04)
+    x.save();x.translate(540,940);x.scale(.6+.4*u,.6+.4*u);x.rotate(-.04)
     x.set_source_rgba(0,0,0,.25*u);rr(x,-400,-460,820,960,20,(0,0,0),.25*u)
     rr(x,-420,-480,820,960,16,'#FFC938',u);rr(x,-396,-456,772,912,8,'#FFFDF4',u)
     for j in range(17):rect(x,-396,-380+j*50,772,3,'#9FC6E8',u*.8)

@@ -246,7 +246,7 @@ def padaria():
     # lousa de precos
     rr(x,200,230,400,330,14,'#8A5A3A');rr(x,214,244,372,302,8,'#2F4A3C')
     for k,(a,b) in enumerate((('PÃO FRANCÊS','0,80'),('PÃO DE ONTEM','0,40'),('ONTEM','2,50'))):
-        y=300+k*86;co='#FFD76B' if k==2 else '#E9F2E4';x.save();x.select_font_face('Poppins',0,1);x.set_font_size(34 if k<2 else 44);x.set_source_rgb(*hexc(co));x.move_to(236,y+14);x.show_text(a);x.move_to(500,y+14);x.show_text(b);x.restore()
+        y=300+k*86;co='#FFD76B' if k==2 else '#E9F2E4';x.save();x.select_font_face('Poppins',0,1);x.set_font_size(34 if k<2 else 44);x.set_source_rgb(*hexc(co));x.move_to(236,y+14);x.show_text(a);x.move_to(500 if k<2 else 474,y+14);x.show_text(b);x.restore()
     txt(x,'(o dia inteiro)',400,520,24,'#E9F2E4',.8)
     # prateleiras de pao (direita, atras do balcao)
     for y in(420,620):

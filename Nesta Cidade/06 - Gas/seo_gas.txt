@@ -58,7 +58,7 @@ A: capa_A_gas.jpg     - "O GÁS SÓ ACABA SE NINGUÉM CONVERSA": Caio de braço 
 B: capa_B_feijao.jpg  - "O GÁS ACABOU NO MEIO DO FEIJÃO": os dois olhando o fogão apagado no domingo (combina com o título B e com o meme do domingo).
 C: capa_C_piada.jpg   - "A PIOR PIADA DO MUNDO": o pai no "Vem quá" e o patinho (mais humor, puxa quem tem pai piadista).
 
-===== VERSÃO PARA POSTAR (17/12) =====
-Postar o arquivo *_v2.mp4: abertura de 1,5 s (trecho de 33.8 s, sem narração) com "POR QUE O GÁS / TÁ ACABANDO?" e depois o vídeo inteiro.
+===== VERSÃO PARA POSTAR (18/12) =====
+Postar o arquivo na_minha_cidade_gas_v3.mp4 (18/12: legenda embaixo, fonte Poppins; NAO usar o v2): abertura de 1,5 s (trecho de 33.8 s, sem narração) com "POR QUE O GÁS / TÁ ACABANDO?" e depois o vídeo inteiro.
 Motivo: o #04 Saudade perdeu ~45% das pessoas no 1º segundo (abertura parada, sem pergunta).
 Refazer: python ../../abertura.py <t> 1.5 "<linha1>" "<linha2>" <v1> <v2> (dentro de codigo/)

@@ -4,7 +4,7 @@
 import os,sys,subprocess,time
 os.environ['PYTHONUTF8']='1'
 modo=sys.argv[1] if len(sys.argv)>1 else 'previa';m=int(sys.argv[2]) if len(sys.argv)>2 else 6
-passo,sw,pasta,saida={'previa':(2,540,'cenas_previa','../PREVIA_padaria.mp4'),'final':(1,1080,'cenas_final','../na_minha_cidade_padaria_v1.mp4')}[modo]
+passo,sw,pasta,saida={'previa':(2,540,'cenas_previa','../PREVIA_padaria.mp4'),'final':(1,1080,'cenas_final','../na_minha_cidade_padaria_v3_sem_abertura.mp4')}[modo]
 if '--limpa' in sys.argv and os.path.isdir(pasta):
     for f in os.listdir(pasta):os.remove(os.path.join(pasta,f))
 from cenas import monta

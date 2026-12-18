@@ -6,11 +6,11 @@ def bg(n):
     if n not in _b:R.seed(4);_b[n]=BGF[n]()
     return _b[n]
 import os
-LEG_MODO=os.environ.get('LEG','foco')   # foco = legenda junto da cabeça de quem está em cena; topo = jeito antigo
+LEG_MODO=os.environ.get('LEG','base')   # base = fixa embaixo, centralizada (referência do TikTok, 18/12); foco = legenda junto da cabeça de quem está em cena; topo = jeito antigo
 SEM_LEG={11,12}   # falas que já aparecem em balão na cena (no modo foco não repete)
 BL=[]
 for li,f in enumerate(FAL):
-    if LEG_MODO=='foco' and li in SEM_LEG:continue
+    if LEG_MODO!='topo' and li in SEM_LEG:continue
     i=0
     while i<len(f):
         g=[f[i]];i+=1
@@ -18,6 +18,7 @@ for li,f in enumerate(FAL):
         BL.append(g)
 FOCO=[]
 def onde_legenda():
+    if LEG_MODO=='base':return 540,1608,92,760   # centro do texto em y~1576; 760 px não encosta nos botões da direita
     if LEG_MODO!='foco':return 540,262,96,930
     vis=[f for f in FOCO if -50<f[1]<1750 and -100<f[0]<1180]
     if not vis:return 540,700,86,800
