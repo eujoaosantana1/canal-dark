@@ -1,13 +1,13 @@
 # Abertura de 1,5 s ("começar pelo meio"): o momento mais forte do episódio, sem legenda,
 # com uma pergunta grande na tela e só música/efeitos (sem narração). Depois vem o vídeo v1 inteiro.
 # uso (de dentro de "NN - Nome/codigo"):
-#   python ../../abertura.py <t_inicio> <dur> "<linha 1>" "<linha 2>" <video_v1> <saida_v2>
+#   python ../../abertura.py <t_inicio> <dur> "<linha 1>" "<linha 2>" <video_v1> <saida_v2> [cx,cy,zoom]   (camera fixa opcional)
 import os,sys,subprocess,wave
 os.environ['PYTHONUTF8']='1';sys.path.insert(0,os.getcwd())
 from pinta import *
 import pinta as pm
 pm.legenda=lambda x,T:None
-t0,dur,L1,L2,v1,v2=float(sys.argv[1]),float(sys.argv[2]),sys.argv[3],sys.argv[4],sys.argv[5],sys.argv[6]
+t0,dur,L1,L2,v1,v2=float(sys.argv[1]),float(sys.argv[2]),sys.argv[3],sys.argv[4],sys.argv[5],sys.argv[6];CAM=[float(v) for v in sys.argv[7].split(",")] if len(sys.argv)>7 else None
 # 1) som sem voz (mesma mixagem do som.py, sem voz.wav)
 src=open('som.py',encoding='utf-8').read().replace("'voz.wav'","'__sem_voz__.wav'").replace("'som.wav'","'som_sem_voz.wav'")
 exec(compile(src,'som.py','exec'),{'__name__':'som'})
@@ -27,7 +27,7 @@ for c in monta():
     for t,cm in simcena(c):
         T_=c.t0+t
         if T_<t0-1e-6 or n>=N:continue
-        im=pm.pinta(c,t,cm).copy();b=np.dstack([im,np.full((H,W,1),255,np.uint8)]).copy(order='C')
+        im=pm.pinta(c,t,CAM or cm).copy();b=np.dstack([im,np.full((H,W,1),255,np.uint8)]).copy(order='C')
         s=C.ImageSurface(C.FORMAT_RGB24,W,H,memoryview(b.reshape(-1)),W*4);x=C.Context(s)
         u=n/FPS;k=1.08-.08*min(1,u/.12);texto(x,k);s.flush()
         p.stdin.write(np.ascontiguousarray(b[:,:,:3]).tobytes());n+=1

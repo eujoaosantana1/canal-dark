@@ -59,6 +59,6 @@ B: capa_B_bicicleta.jpg  - "QUEM QUEBROU A MINHA BICICLETA?": a Duda de mão na 
 C: capa_C_balanca.jpg    - "CAIU SOZINHA?": o Tonhão sem graça e a balança com o carimbo SEM CONSERTO (mais humor).
 
 ===== VERSÃO PARA POSTAR (18/12) =====
-Postar o arquivo na_minha_cidade_oficina_v3.mp4 (18/12: legenda embaixo, fonte Poppins; NAO usar o v2): abertura de 1,5 s (trecho de 29.5 s, sem narração) com "QUEM QUEBROU / A MINHA BICICLETA?" e depois o vídeo inteiro.
+Postar o arquivo na_minha_cidade_oficina_v3.mp4 (18/12: legenda embaixo, fonte Poppins; NAO usar o v2): abertura de 1,5 s (trecho de 29.36 s, câmera 560,1080,1.15, sem narração) com "QUEM QUEBROU / A MINHA BICICLETA?" e depois o vídeo inteiro.
 Motivo: o #04 Saudade perdeu ~45% das pessoas no 1º segundo (abertura parada, sem pergunta).
 Refazer: python ../../abertura.py <t> 1.5 "<linha1>" "<linha2>" <v1> <v2> (dentro de codigo/)
